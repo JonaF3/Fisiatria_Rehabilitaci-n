@@ -1,0 +1,9 @@
+numpy
+opencv-python
+pygame
+onnxruntime
+mutagen
+mediapipe
+psutil
+GPUtil
+psycopg2-binary
